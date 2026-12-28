@@ -12,13 +12,14 @@ android {
         applicationId = "com.nyxie.companion"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "2.0.0-beta.3"
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+        isDebuggable = false
+        isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
