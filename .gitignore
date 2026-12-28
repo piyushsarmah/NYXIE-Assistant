@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js
+node_modules/
+*.tsbuildinfo
+.vite/
+
+# Android
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Private data and credentials
+windows-agent/data/
+.env
+.env.*
+*.db
+*.db-*
+*.pem
+*.key
+*.pfx
+*.log
+
+# Windows files
+*.lnk
+*.download
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
