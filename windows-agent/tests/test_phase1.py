@@ -123,21 +123,20 @@ def test_windows_dashboard_routes(tmp_path: Path) -> None:
         prof_up = client.put(
             f"/api/profile?token={tok}",
             json={
-                "name": "Pijus",
-                "age": "24",
-                "height": "176 cm",
-                "weight": "70 kg",
-                "bio": "Building NYXIE",
-                "instagram": "@pijus",
-                "twitter": "@pijus_dev",
-                "facebook": "pijus.fb",
-                "youtube": "@pijusyt",
+        "name": "DemoUser",
+        "age": "25",
+        "height": "175 cm",
+        "weight": "70 kg",
+        "bio": "Building NYXIE",
+        "instagram": "@demouser",
+        "twitter": "@demouser",
+        "facebook": "demouser.fb",
+        "youtube": "@demouser",
             },
         )
         assert prof_up.status_code == 200
-        assert prof_up.json()["profile"]["instagram"] == "@pijus"
-        assert client.get(f"/api/profile?token={tok}").json()["profile"]["name"] == "Pijus"
-
+        assert prof_up.json()["profile"]["instagram"] == "@demouser"
+        assert client.get(f"/api/profile?token={tok}").json()["profile"]["name"] == "DemoUser"
         st_up = client.put(
             f"/api/settings?token={tok}",
             json={"weather_city": "Kolkata", "auto_start_server": False, "openai_api_key": "sk-test-secret-1234"},
